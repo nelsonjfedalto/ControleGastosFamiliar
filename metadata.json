@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Controle de Despesas Familiares",
+  "description": "Uma aplicação web para controlar as finanças da família, rastreando despesas fixas e gastos com cartão de crédito. Fornece um resumo claro do total de despesas.",
+  "requestFramePermissions": []
+}
